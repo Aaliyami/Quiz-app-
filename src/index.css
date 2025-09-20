@@ -1,0 +1,21 @@
+*{
+    padding:0px;
+    margin:0px;
+}
+.container{
+   text-align: center;
+   margin-top:8rem;
+  
+  
+}
+h1{
+    font-family: cursive;
+    margin:10px;
+}
+button{
+    cursor:pointer;
+  padding:5px;
+   /* margin-top: 5rem;
+   margin-right: 8rem; */
+   
+}

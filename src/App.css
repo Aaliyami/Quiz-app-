@@ -1,0 +1,19 @@
+*{
+    padding: 0px;
+    margin:0px;
+}
+body{
+    background-image: url(https://i.pinimg.com/originals/db/2b/dd/db2bddb0b3122cbb8d5647add2fc6dae.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+h1{
+    font-family:'Courier New', Courier, monospace ;
+    text-align: center;
+    margin-top: 10rem;
+    color:whitesmoke;
+}
+button{
+    margin-left: 25rem;
+    
+}
